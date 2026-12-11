@@ -11,13 +11,13 @@ redirect_from:
 
 Education
 ------
-* Ph.D in Geophysics, Massachusetts Institute of Technology, 2027 (expected)
+* Ph.D in Geophysics, Massachusetts Institute of Technology (expected on Feb, 2027)
 * M.S. in Earth and Planetary Sciences, Tokyo Institute of Technology, 2021
 * B.S. in Earth and Planetary Sciences, Tokyo Institute of Technology, 2019
 
 Publications
 ------
-[5]. A. Tsuchiyama, W. B. Frank, G. A. Prieto, Transient behaviors of intermediate-depth earthquakes within the Bucaramanga Nest, Colombia (in prep.)
+[5]. A. Tsuchiyama, W. B. Frank, G. A. Prieto, Localized transient behaviors of intermediate-depth earthquakes within the Bucaramanga Nest, Colombia (in prep.)
 
 [4]. A. Tsuchiyama, J. Lorenzo-Trueba, S. P. D. Birch, J. Soderblom, A. D. Ashton, J. T. Perron, River delta deposition and sea-level change on Titan (in review)
 
@@ -48,6 +48,7 @@ Grants & Scholarship & Fellowship
   
 Talks
 ------
+* The workshop on the thermal structure of subduction zones, Earthquake Research Institute, University of Tokyo, Japan (November 2026, invited)
 * The 7th slow-to-fast earthquake seminar, Earthquake Research Institute, University of Tokyo, Japan (August 2025)
 * Servicio Geológico Colombiano (SGC) seminar, Bogotá, Colombia (August 2024)
 * SOLIST seminar, Tsukuba (February 2022, invited) 
