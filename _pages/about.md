@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Ayako Tsuchiyama is a PhD candidate in Geophysics, Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology. My research focuses on seismology, including deep earthquakes and deformation processes in subduction zones, as well as planetary seismology applications to the Moon and Titan. 
+Ayako Tsuchiyama is a PhD candidate in Geophysics, Department of Earth, Atmospheric and Planetary Sciences, Massachusetts Institute of Technology. My research primarily focuses on seismology, including deep earthquakes and deformation processes in subduction zones. My second project at MIT was planetary geomorphology on Titan. 
 
 Outside of research, I enjoy Japanese archery, photography, knitting, embroidery, running, and dancing. I was fortunate to be selected for MIT's glassblowing class through a lottery system and took arts classes in photo editing and wheel throwing pottery.
 <p align="center">
