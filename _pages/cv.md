@@ -21,11 +21,11 @@ Publications
 
 [4]. **A. Tsuchiyama**, J. Lorenzo-Trueba, S. P. D. Birch, J. Soderblom, A. D. Ashton, J. T. Perron, River delta deposition and sea-level change on Titan (in revision)
 
-[3]. **A. Tsuchiyama**, W. B. Frank, G. A. Prieto, Deep Earthquakes sweep through the Bucaramanga Nest. Science Advances (in press).
+[3]. **A. Tsuchiyama**, W. B. Frank, G. A. Prieto, Deep Earthquakes sweep through the Bucaramanga Nest. *Science Advances* (in press).
 
-[2]. **A. Tsuchiyama**, T. Taira, J. Nakajima, & R. Bürgmann, (2022). Emergence of Low‐Frequency Aftershocks of the 2019 Ridgecrest Earthquake Sequence. Bulletin of the Seismological Society of America. [LINK](https://doi.org/10.1785/0120210206) 
+[2]. **A. Tsuchiyama**, T. Taira, J. Nakajima, & R. Bürgmann, (2022). Emergence of Low‐Frequency Aftershocks of the 2019 Ridgecrest Earthquake Sequence. *Bulletin of the Seismological Society of America*. [LINK](https://doi.org/10.1785/0120210206) 
 
-[1]. **A. Tsuchiyama** and J. Nakajima, “Diversity of deep earthquakes with waveform similarity,” Physics of the Earth and Planetary Interiors, 314, 106695 (2021). [LINK](https://doi.org/10.1016/j.pepi.2021.106695)
+[1]. **A. Tsuchiyama** and J. Nakajima, “Diversity of deep earthquakes with waveform similarity,” *Physics of the Earth and Planetary Interiors*, 314, 106695 (2021). [LINK](https://doi.org/10.1016/j.pepi.2021.106695)
   
 Awards
 ------
@@ -55,13 +55,13 @@ Talks & Seminars
 
 Selected Conference Presentations
 ------
-* **A. Tsuchiyama**, WB Frank, GA Prieto, Deep earthquakes sweep through the Bucaramanga Nest, Cargèse 2026 School on Subduction Zone Processes (oral, 2026)
-* **A. Tsuchiyama**, WB Frank, GA Prieto, The spatio-temporal scales of a self-sustaining stress transfer mechanism responsible for intermediate-Depth earthquakes within the Bucaramanga Nest, Colombia, SSA Annual Meeting (poster, 2026)
-* **A. Tsuchiyama**, WB Frank, GA Prieto, Deep earthquakes episodically sweep through the Bucaramanga Nest, SSA Annual Meeting (oral, 2025)
-* **A. Tsuchiyama**, J. Lorenzo-Trueba, S. P. D. Birch, J. Soderblom, A. D. Ashton, J. T. Perron, River delta deposition and sea-level change on Titan, Titan northeastern workshop (oral, 2025)
-* **A. Tsuchiyama**, WB Frank, GA Prieto, The evolution of seismic behavior in the Bucaramanga earthquake Nest, Colombia, AGU Fall Meeting (oral, 2024)
-* **A. Tsuchiyama**, W. B. Frank, G. A. Prieto, A systematic detection of intermediate depth earthquakes within the Bucaramanga earthquake nest, Colombia, Cargèse 2023 School on Subduction Zone Processes, France (poster, 2023)
-* **A. Tsuchiyama** and J. Nakajima, Diverse-source parameters of deep earthquakes, JpGU Annual Meeting (oral, 2021)
+* **A. Tsuchiyama**, WB Frank, GA Prieto, Deep earthquakes sweep through the Bucaramanga Nest, *Cargèse 2026 School on Subduction Zone Processes*, France (oral, 2026)
+* **A. Tsuchiyama**, WB Frank, GA Prieto, The spatio-temporal scales of a self-sustaining stress transfer mechanism responsible for intermediate-Depth earthquakes within the Bucaramanga Nest, Colombia, *SSA Annual Meeting*, CA, USA (poster, 2026)
+* **A. Tsuchiyama**, WB Frank, GA Prieto, Deep earthquakes episodically sweep through the Bucaramanga Nest, *SSA Annual Meeting*, MD, USA (oral, 2025)
+* **A. Tsuchiyama**, J. Lorenzo-Trueba, S. P. D. Birch, J. Soderblom, A. D. Ashton, J. T. Perron, River delta deposition and sea-level change on Titan, *Titan northeastern regional workshop*, CT, USA (oral, 2025)
+* **A. Tsuchiyama**, WB Frank, GA Prieto, The evolution of seismic behavior in the Bucaramanga earthquake Nest, Colombia, *AGU Fall Meeting*, CA, USA (oral, 2024)
+* **A. Tsuchiyama**, W. B. Frank, G. A. Prieto, A systematic detection of intermediate depth earthquakes within the Bucaramanga earthquake nest, Colombia, *Cargèse 2023 School on Subduction Zone Processes*, France (poster, 2023)
+* **A. Tsuchiyama** and J. Nakajima, Diverse-source parameters of deep earthquakes, *JpGU Annual Meeting*, Japan (oral, 2021)
   
 Teaching Assistant
 ------
