@@ -19,4 +19,4 @@ I have also worked on identifying low-frequency earthquakes in the shallow crust
 
 Project #3: Delta deposition under sea-level cycles of Titan
 ------
-For my second project at MIT EAPS, I have been investigating how sea-level changes influence the detectability of fluvial deltas on Titan surface liquids by modeling the topography and generating synthetic radar images. **The manuscript is under review.** 
+For my second project at MIT EAPS, I have been investigating how sea-level changes influence the detectability of fluvial deltas on Titan surface liquids by modeling the topography and generating synthetic radar images. **The manuscript is in revision.** 
